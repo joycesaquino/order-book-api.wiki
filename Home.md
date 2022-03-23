@@ -20,7 +20,7 @@ O que preciso fazer ?
 - O uso da maquina de estados considerando a disponibilidade do registro de compra e venda irá garantir que compra e venda deem match com um único registro, garantindo assim a consistência no fluxo;
 - Caso um registro já tenha "race condition" na atualização do mesmo seria usado o ConditionalCheckFailed do banco como parâmetro para retentativa no match desse registro com outros possíveis.
 
-### Order Book API
+### [Order book API](https://github.com/joycesaquino/order-book-api)
 
 ![Untitled Diagram drawio](https://user-images.githubusercontent.com/12643220/159604280-63e1cc95-41b9-4994-8a89-f4ca1764f955.png)
 
@@ -57,7 +57,7 @@ Dynamo Stream Output
         }
     }
 
-### Match Engine
+### [Match Engine](https://github.com/joycesaquino/order-book-match-engine)
 ![Untitled Diagram drawio (3)](https://user-images.githubusercontent.com/12643220/159613145-5bd20fe8-9e54-436b-a641-e11a69c43ef4.png)
 
 
