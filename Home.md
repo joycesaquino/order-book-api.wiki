@@ -121,7 +121,7 @@ Output - SQS Payload
 
 ### [Wallet API](https://github.com/joycesaquino/order-book-wallet-api)
 - API Feita em java recebe uma lista com as transações e Ids de usuários de cada transação.
-- Efetua a atualização de cada usuário na carteira usando [TransactWriteItems](https://aws.amazon.com/pt/blogs/aws/new-amazon-dynamodb-transactions/)
+- Efetua a transação de cada operação para determinado usuário na carteira usando [TransactWriteItems](https://aws.amazon.com/pt/blogs/aws/new-amazon-dynamodb-transactions/)
 
       {
           "value": 100.99,
