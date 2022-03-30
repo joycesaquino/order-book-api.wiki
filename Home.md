@@ -108,7 +108,7 @@ Output - SQS Payload
       }
     ]
 
-### Wallet API Integration
+### [Wallet API Integration](https://github.com/joycesaquino/order-book-wallet-integration)
 ![Untitled Diagram drawio (2)](https://user-images.githubusercontent.com/12643220/159613201-a885f178-0199-403e-8aac-c75d0f66cc12.png)
 
 - Função serverless feita em Golang. 
@@ -119,7 +119,7 @@ Output - SQS Payload
 - Em cenários de caos o tempo de retenção das mensagens na fila pode ser de até 7/14 dias para não perdermos os dados.
 - Cada resultado de transação é enviada para o S3 afim de manter um histórico.
 
-### Wallet API
+### [Wallet API](https://github.com/joycesaquino/order-book-wallet-api)
 - API Feita em java recebe uma lista com as transações e Ids de usuários de cada transação.
 - Efetua a atualização de cada usuário na carteira usando [TransactWriteItems](https://aws.amazon.com/pt/blogs/aws/new-amazon-dynamodb-transactions/)
 
